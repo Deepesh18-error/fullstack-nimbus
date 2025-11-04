@@ -1,0 +1,23 @@
+{
+  "name": "transactional-system",
+  "version": "1.0.0",
+  "description": "A demonstration of a transactional system with rollback capability.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "transaction",
+    "rollback",
+    "sequelize",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sequelize": "^6.25.3",
+    "sqlite3": "^5.1.2"
+  }
+}
